@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Credentials - never commit these
+cred.json
+*.pem
+*.p8
+
+# Generated output (not the tracked sample_prompts.xlsx)
+downloaded_images/
+uploaded_files.xlsx
+
+# OS
+.DS_Store
+
+# Node (in case tooling is added later)
+node_modules/

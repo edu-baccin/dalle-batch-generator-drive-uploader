@@ -1,0 +1,6 @@
+httpx
+pandas
+openpyxl
+tenacity
+google-api-python-client
+google-auth
